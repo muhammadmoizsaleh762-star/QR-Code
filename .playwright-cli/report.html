@@ -1,0 +1,1793 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mirchi 360 Mirpurkhas — Entrepreneurship Assignment Project Report</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: A4;
+      margin: 9.5mm 11mm 12mm 11mm;
+    }
+
+    :root {
+      --ink: #1c1917;
+      --ink-soft: #44403c;
+      --muted: #78716c;
+      --border: #e7e5e4;
+      --surface: #fafaf9;
+      --surface-warm: #fffbeb;
+      --amber: #d97706;
+      --amber-dark: #b45309;
+      --amber-soft: #fef3c7;
+      --charcoal: #181412;
+      --emerald: #047857;
+      --emerald-soft: #ecfdf5;
+      --rose: #be123c;
+      --rose-soft: #fff1f2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      font-size: 8.2pt;
+      line-height: 1.37;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      margin: 0;
+    }
+
+    .page {
+      page-break-after: always;
+      break-after: page;
+      position: relative;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    /* COVER PAGE */
+    .cover {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 268mm;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #d6d3d1;
+    }
+
+    .cover-hero {
+      background: linear-gradient(135deg, #120f0d 0%, #231a12 60%, #3b240b 100%);
+      color: #ffffff;
+      padding: 30px 34px 28px 34px;
+      position: relative;
+      border-bottom: 5px solid var(--amber);
+    }
+
+    .cover-badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(245, 158, 11, 0.55);
+      color: #fcd34d;
+      font-size: 7.8pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #f59e0b, #b45309);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #181412;
+      font-size: 20px;
+      font-weight: 800;
+      box-shadow: 0 6px 20px rgba(245, 158, 11, 0.35);
+      flex-shrink: 0;
+    }
+
+    .cover-title {
+      font-size: 30pt;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin: 0;
+    }
+
+    .cover-subtitle {
+      font-size: 13pt;
+      color: #fde68a;
+      font-weight: 500;
+      margin: 10px 0 0 0;
+      line-height: 1.38;
+    }
+
+    .cover-tagline {
+      margin-top: 18px;
+      color: #d6d3d1;
+      font-size: 9.2pt;
+      max-width: 92%;
+      line-height: 1.55;
+    }
+
+    .cover-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .cover-stat {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .cover-stat .label {
+      font-size: 6.5pt;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: #a8a29e;
+      font-weight: 700;
+    }
+
+    .cover-stat .val {
+      font-size: 12.5pt;
+      font-weight: 800;
+      color: #fbbf24;
+      margin-top: 2px;
+    }
+
+    .cover-body {
+      padding: 20px 34px 16px 34px;
+      background: #ffffff;
+      flex: 1;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .meta-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 14px;
+    }
+
+    .meta-card h4 {
+      margin: 0 0 6px 0;
+      font-size: 7.3pt;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--amber-dark);
+      font-weight: 800;
+    }
+
+    .meta-card p {
+      margin: 2.5px 0;
+      font-size: 8.2pt;
+      color: var(--ink-soft);
+    }
+
+    .meta-card strong {
+      color: var(--ink);
+    }
+
+    .members-box {
+      border: 1.5px dashed #d6d3d1;
+      border-radius: 10px;
+      padding: 10px 14px;
+      background: #fcfcfb;
+      margin-bottom: 13px;
+    }
+
+    .members-box h4 {
+      margin: 0 0 6px 0;
+      font-size: 7.3pt;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .members-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 18px;
+    }
+
+    .member-slot {
+      font-size: 8pt;
+      color: var(--muted);
+      border-bottom: 1px solid #d6d3d1;
+      padding: 4px 0 3px 0;
+    }
+
+    .toc-card {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+
+    .toc-card h4 {
+      margin: 0 0 6px 0;
+      font-size: 7.3pt;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--amber-dark);
+      font-weight: 800;
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px 20px;
+      font-size: 8pt;
+      color: var(--ink-soft);
+    }
+
+    .toc-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dotted #e5d5b0;
+      padding: 2px 0;
+    }
+
+    .toc-item b {
+      color: var(--ink);
+    }
+
+    .cover-footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 10px 34px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.4pt;
+      color: var(--muted);
+    }
+
+    .cover-footer code {
+      background: #e7e5e4;
+      color: #1c1917;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 6.9pt;
+    }
+
+    /* SECTION HEADERS */
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      border-bottom: 2px solid var(--amber);
+      padding-bottom: 4px;
+      margin: 10px 0 7px 0;
+      page-break-after: avoid;
+    }
+
+    .section-header.first {
+      margin-top: 0;
+    }
+
+    .sec-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: var(--charcoal);
+      color: #fbbf24;
+      font-weight: 800;
+      font-size: 8.5pt;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-header h2 {
+      font-size: 13pt;
+      color: var(--charcoal);
+      letter-spacing: -0.01em;
+    }
+
+    h3.sub {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 8.3pt;
+      font-weight: 800;
+      color: var(--charcoal);
+      margin: 8px 0 3.5px 0;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      page-break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 4.5px 0;
+      color: var(--ink-soft);
+    }
+
+    ul {
+      margin: 2px 0 5px 0;
+      padding-left: 15px;
+      color: var(--ink-soft);
+      line-height: 1.33;
+    }
+
+    li {
+      margin-bottom: 2px;
+    }
+
+    /* CARDS & GRIDS */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+      margin-bottom: 7px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+      margin-bottom: 7px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      break-inside: avoid;
+    }
+
+    .card.amber {
+      background: var(--surface-warm);
+      border-color: #fde68a;
+    }
+
+    .card.emerald {
+      background: var(--emerald-soft);
+      border-color: #a7f3d0;
+    }
+
+    .card.dark {
+      background: var(--charcoal);
+      color: #f5f5f4;
+      border-color: #292524;
+    }
+
+    .card.dark p, .card.dark li {
+      color: #d6d3d1;
+    }
+
+    .card.dark h4 {
+      color: #fbbf24;
+    }
+
+    .card h4 {
+      margin: 0 0 4px 0;
+      font-size: 8pt;
+      font-weight: 800;
+      color: var(--charcoal);
+    }
+
+    .callout {
+      border-left: 4px solid var(--amber);
+      background: #fffbeb;
+      padding: 6.5px 10px;
+      border-radius: 0 8px 8px 0;
+      margin: 6px 0 7px 0;
+      font-size: 7.8pt;
+      color: #44403c;
+      break-inside: avoid;
+    }
+
+    .callout strong {
+      color: #92400e;
+    }
+
+    .callout.note-green {
+      border-left-color: var(--emerald);
+      background: var(--emerald-soft);
+    }
+
+    .callout.note-green strong {
+      color: var(--emerald);
+    }
+
+    /* TABLES */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 4px 0 7px 0;
+      font-size: 7.5pt;
+      break-inside: avoid;
+    }
+
+    th {
+      background: var(--charcoal);
+      color: #fef3c7;
+      text-align: left;
+      padding: 4.5px 6.5px;
+      font-weight: 700;
+      font-size: 6.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border: 1px solid #292524;
+    }
+
+    td {
+      padding: 4px 6.5px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--ink-soft);
+      line-height: 1.3;
+    }
+
+    tr:nth-child(even) td {
+      background: #fafaf9;
+    }
+
+    tr.highlight-row td {
+      background: #fffbeb !important;
+      font-weight: 700;
+      color: var(--charcoal);
+      border-top: 1.5px solid var(--amber);
+      border-bottom: 1.5px solid var(--amber);
+    }
+
+    tr.total-row td {
+      background: #f5f5f4 !important;
+      font-weight: 800;
+      color: var(--charcoal);
+      border-top: 1.5px solid #a8a29e;
+    }
+
+    .num {
+      text-align: right;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* KPI TILES */
+    .kpi {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--amber);
+      border-radius: 8px;
+      padding: 6.5px 9px;
+      break-inside: avoid;
+    }
+
+    .kpi.green {
+      border-top-color: var(--emerald);
+    }
+
+    .kpi.dark-top {
+      border-top-color: var(--charcoal);
+    }
+
+    .kpi .k-label {
+      font-size: 6.2pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+    }
+
+    .kpi .k-val {
+      font-size: 11.8pt;
+      font-weight: 800;
+      color: var(--charcoal);
+      margin-top: 1px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi .k-sub {
+      font-size: 6.6pt;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    /* BUSINESS MODEL CANVAS */
+    .bmc {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4.5px;
+      margin: 4px 0 6px 0;
+      break-inside: avoid;
+    }
+
+    .bmc-cell {
+      border: 1px solid #d6d3d1;
+      border-radius: 6px;
+      padding: 4px 5.5px;
+      background: #ffffff;
+      font-size: 6.4pt;
+      line-height: 1.23;
+    }
+
+    .bmc-cell h5 {
+      margin: 0 0 2px 0;
+      font-size: 6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--amber-dark);
+      border-bottom: 1px solid #f5f5f4;
+      padding-bottom: 1.5px;
+    }
+
+    .bmc-cell ul {
+      margin: 0;
+      padding-left: 10px;
+      line-height: 1.22;
+    }
+
+    .bmc-cell li {
+      margin-bottom: 1px;
+    }
+
+    .bmc-tall {
+      grid-row: span 2;
+      background: #fafaf9;
+    }
+
+    .bmc-vp {
+      background: #fffbeb;
+      border-color: #fbbf24;
+    }
+
+    .bmc-bottom-left {
+      grid-column: span 2;
+      background: #fafaf9;
+    }
+
+    .bmc-bottom-right {
+      grid-column: span 3;
+      background: #ecfdf5;
+      border-color: #6ee7b7;
+    }
+
+    /* BADGES */
+    .tag {
+      display: inline-block;
+      font-size: 6.2pt;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 999px;
+      background: #f5f5f4;
+      color: #44403c;
+      border: 1px solid #e7e5e4;
+      margin-right: 2px;
+    }
+
+    .tag.amber { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
+    .tag.green { background: #d1fae5; color: #065f46; border-color: #6ee7b7; }
+    .tag.rose  { background: #ffe4e6; color: #9f1239; border-color: #fda4af; }
+
+    /* FORMULA BOX */
+    .formula-box {
+      background: #181412;
+      color: #f5f5f4;
+      border-radius: 9px;
+      padding: 8.5px 12px;
+      margin: 6px 0 7px 0;
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 10px;
+      align-items: center;
+      break-inside: avoid;
+    }
+
+    .formula-box .eq {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 8.5pt;
+      color: #fde68a;
+      font-weight: 700;
+      margin: 2px 0;
+    }
+
+    .formula-box .small {
+      font-size: 7.1pt;
+      color: #d6d3d1;
+    }
+
+    .formula-result {
+      text-align: center;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      border-radius: 8px;
+      padding: 7px 9px;
+    }
+
+    .formula-result .big {
+      font-size: 16pt;
+      font-weight: 800;
+      color: #fbbf24;
+      line-height: 1.1;
+    }
+
+    .formula-result .cap {
+      font-size: 6.7pt;
+      color: #fef3c7;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    /* CHART WRAP */
+    .chart-card {
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 10px 4px 10px;
+      background: #ffffff;
+      margin: 6px 0;
+      break-inside: avoid;
+    }
+
+    .chart-card h4 {
+      margin: 0 0 3px 0;
+      font-size: 7.7pt;
+      font-weight: 800;
+      color: var(--charcoal);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .legend {
+      display: flex;
+      gap: 9px;
+      font-size: 6.5pt;
+      font-weight: 600;
+      color: var(--ink-soft);
+      white-space: nowrap;
+    }
+
+    .legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .swatch {
+      width: 9px;
+      height: 2.5px;
+      display: inline-block;
+      border-radius: 2px;
+    }
+
+    /* COMPACT MENU APPENDIX */
+    table.compact th {
+      padding: 3.5px 5.5px;
+      font-size: 6.3pt;
+    }
+    table.compact td {
+      padding: 3px 5.5px;
+      font-size: 6.7pt;
+      line-height: 1.24;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      margin-bottom: 4px;
+      font-size: 8pt;
+      color: var(--ink-soft);
+    }
+
+    .checkbox {
+      width: 12px;
+      height: 12px;
+      border: 1.5px solid var(--amber-dark);
+      border-radius: 3px;
+      margin-top: 2px;
+      flex-shrink: 0;
+      background: #fffbeb;
+    }
+
+    .tech-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin: 5px 0 6px 0;
+    }
+    .tech-pill {
+      font-size: 7pt;
+      font-weight: 700;
+      padding: 2.5px 8px;
+      border-radius: 6px;
+      background: #292524;
+      color: #fde68a;
+    }
+
+    .flow-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5px;
+      margin: 6px 0 8px 0;
+      break-inside: avoid;
+    }
+    .flow-step {
+      flex: 1;
+      text-align: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--amber);
+      border-radius: 8px;
+      padding: 7px 6px;
+      font-size: 7.2pt;
+    }
+    .flow-step b {
+      display: block;
+      color: var(--charcoal);
+      font-size: 7.7pt;
+      margin-bottom: 2px;
+    }
+    .flow-arrow {
+      color: var(--amber-dark);
+      font-weight: 900;
+      font-size: 12pt;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== PAGE 1: COVER PAGE ==================== -->
+  <div class="page">
+    <div class="cover">
+      <div class="cover-hero">
+        <div class="cover-badge">Entrepreneurship Assignment • Virtual Class Week 16</div>
+        <div class="brand-row">
+          <div class="brand-icon">M</div>
+          <div>
+            <h1 class="cover-title">Mirchi 360 Mirpurkhas</h1>
+            <div class="cover-subtitle">QR-Powered Smart Dining &amp; Budget Student Meal-Box Platform</div>
+          </div>
+        </div>
+        <p class="cover-tagline">
+          A complete business &amp; technical project report combining an authentic Pakistani desi, charcoal BBQ, and fast-food kitchen in Mirpurkhas with a live, full-stack QR digital ordering web app, real-time Kitchen Display System (KDS), and affordable single-portion student meal boxes.
+        </p>
+
+        <div class="cover-stats">
+          <div class="cover-stat">
+            <div class="label">Live Menu Items</div>
+            <div class="val">21 Dishes</div>
+          </div>
+          <div class="cover-stat">
+            <div class="label">Student Box Price</div>
+            <div class="val">Rs. 450</div>
+          </div>
+          <div class="cover-stat">
+            <div class="label">Break-Even Volume</div>
+            <div class="val">600 / mo</div>
+          </div>
+          <div class="cover-stat">
+            <div class="label">Startup Capital</div>
+            <div class="val">Rs. 180k</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cover-body">
+        <div class="meta-grid">
+          <div class="meta-card">
+            <h4>Assignment Details</h4>
+            <p><strong>Course:</strong> Entrepreneurship</p>
+            <p><strong>Submission Week:</strong> Virtual Class Week No. 16 (LMS)</p>
+            <p><strong>Due Date:</strong> 30 / 12 / 2026 (No late submission)</p>
+            <p><strong>Total Marks:</strong> 10 (+ Extra Marks for Real Sales)</p>
+            <p><strong>Format:</strong> Individual LMS upload (Group of 2–4 students)</p>
+          </div>
+          <div class="meta-card">
+            <h4>Venture Contact &amp; Prototype</h4>
+            <p><strong>Brand:</strong> Mirchi 360 Mirpurkhas</p>
+            <p><strong>Location:</strong> GX76+9HM, Main Ring Road, Mirpurkhas, Sindh</p>
+            <p><strong>Phone:</strong> +92 336 3300360</p>
+            <p><strong>Hours:</strong> Open Daily 11:00 AM – 12:00 AM</p>
+            <p><strong>Guest Wi-Fi:</strong> Mirchi360_Guest (Pass: mirchi360mpk)</p>
+          </div>
+        </div>
+
+        <div class="members-box">
+          <h4>Group Members (2–4 Students — Complete Before LMS Upload)</h4>
+          <div class="members-grid">
+            <div class="member-slot">1. Name: ______________________ &nbsp; Roll No: ____________</div>
+            <div class="member-slot">2. Name: ______________________ &nbsp; Roll No: ____________</div>
+            <div class="member-slot">3. Name: ______________________ &nbsp; Roll No: ____________</div>
+            <div class="member-slot">4. Name: ______________________ &nbsp; Roll No: ____________</div>
+          </div>
+        </div>
+
+        <div class="toc-card">
+          <h4>Report Contents</h4>
+          <div class="toc-grid">
+            <div class="toc-item"><span><b>1.</b> Problem &amp; Opportunity</span><span>p. 2</span></div>
+            <div class="toc-item"><span><b>5.</b> Operations &amp; Startup Costs</span><span>p. 4</span></div>
+            <div class="toc-item"><span><b>2.</b> Solution, Value Prop &amp; Tech Stack</span><span>p. 2</span></div>
+            <div class="toc-item"><span><b>6.</b> Key Check: Cost-Per-Box &amp; Break-Even</span><span>p. 5</span></div>
+            <div class="toc-item"><span><b>3.</b> Target Market &amp; Competitor Analysis</span><span>p. 3</span></div>
+            <div class="toc-item"><span><b>7.</b> Risks, Ethics &amp; Action Checklist</span><span>p. 6</span></div>
+            <div class="toc-item"><span><b>4.</b> Business Model, Revenue &amp; Canvas</span><span>p. 3</span></div>
+            <div class="toc-item"><span><b>A.</b> Appendix: Full Live Menu (21 Items)</span><span>p. 7</span></div>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:11px;">
+          <strong>Note on Data Transparency:</strong> All brand details, menu items, PKR prices, dining stations, and web application features reflect the live <em>Mirchi 360 Mirpurkhas</em> software project. Startup capital, fixed expenses, demand estimates, and cost-per-box breakdowns are realistic illustrative estimates for Mirpurkhas and should be updated with your group's actual supplier quotes or real sales receipts before submission.
+        </div>
+      </div>
+
+      <div class="cover-footer">
+        <span><strong>Live Prototype:</strong> <code>https://ais-pre-bnlo5enxaapketvzwpctjr-803487227090.asia-east1.run.app</code></span>
+        <span>Mirchi 360 Mirpurkhas • Project Report</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE 2: PROBLEM & SOLUTION ==================== -->
+  <div class="page">
+    <div class="section-header first">
+      <div class="sec-num">1</div>
+      <h2>Problem &amp; Opportunity</h2>
+    </div>
+
+    <p>
+      Undergraduate and graduate students living away from home in Mirpurkhas (hostels, shared flats, and rented rooms) face a daily, recurring struggle to find affordable, hygienic, and filling meals between classes and late-night study hours. Existing food options force students to choose between low hygiene, high prices, or slow manual ordering.
+    </p>
+
+    <div class="grid-3">
+      <div class="card">
+        <h4>Budget vs. Quality Gap</h4>
+        <p>Full restaurant dishes such as 1 kg Karahi or family BBQ platters are priced for groups, making them unaffordable for a single student living on a tight monthly allowance.</p>
+      </div>
+      <div class="card">
+        <h4>Slow &amp; Error-Prone Ordering</h4>
+        <p>Paper menus, verbal waiter orders, and busy phone lines during dinner rush lead to wrong spice levels, missing add-ons, long waits, and awkward bill-splitting among friends.</p>
+      </div>
+      <div class="card">
+        <h4>Hidden Fees &amp; No Transparency</h4>
+        <p>Third-party delivery apps add commission markups and service fees that raise meal costs, while diners rarely see live prep status or sold-out items before ordering.</p>
+      </div>
+    </div>
+
+    <h3 class="sub">Why Existing Options Fall Short</h3>
+    <ul>
+      <li><strong>Roadside Dhabas &amp; Stalls:</strong> Low prices (Rs. 180–300), but inconsistent hygiene, no clean seating, no ingredient customization, and no reliable delivery or digital ordering.</li>
+      <li><strong>Traditional Sit-Down Restaurants:</strong> Strong taste and ambiance, but large family portions, high minimum spend, and manual paper-ticket workflows slow down quick student meals.</li>
+      <li><strong>General Delivery Aggregators:</strong> Convenient reach, yet high platform commissions squeeze restaurant margins and push up final student bills—while offering no in-table QR ordering or kitchen display tools.</li>
+    </ul>
+
+    <div class="callout note-green">
+      <strong>The Opportunity:</strong> Combine <strong>Mirchi 360 Mirpurkhas's</strong> popular desi, charcoal BBQ, and fast-food kitchen with a <strong>zero-commission QR ordering web platform</strong> and <strong>single-portion Rs. 450 Student Meal Boxes</strong>. Students gain fast, hygienic, customizable meals at fair prices, while the restaurant eliminates order errors and maximizes kitchen efficiency.
+    </div>
+
+    <div class="section-header" style="margin-top:11px;">
+      <div class="sec-num">2</div>
+      <h2>Solution &amp; Value Proposition</h2>
+    </div>
+
+    <p>
+      We built a complete, mobile-first <strong>full-stack QR Dining &amp; Live Ordering System</strong> tailored specifically for <strong>Mirchi 360 Mirpurkhas</strong>. Customers scan a QR code with any phone camera—with zero app-store downloads—and place customized orders that appear instantaneously in the kitchen.
+    </p>
+
+    <div class="flow-row">
+      <div class="flow-step"><b>1. Scan Table QR</b>Phone camera opens <code>?table=X</code> menu instantly</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><b>2. Customize Dish</b>Portion, spice level, bread &amp; add-ons</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><b>3. Split &amp; Pay</b>Auto tax, tip, bill split &amp; checkout</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><b>4. Live KDS Sync</b>Instant alert chime on Admin KDS</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><b>5. Track Live</b>Guest sees New → Cooking → Ready → Served</div>
+    </div>
+
+    <div class="grid-2" style="font-size:7.45pt;margin-bottom:6px;">
+      <div class="card" style="padding:6.5px 9px;">
+        <h4 style="margin-bottom:3px;">Customer QR Menu &amp; Ordering App</h4>
+        <ul style="line-height:1.27;margin-bottom:0;">
+          <li><strong>Zero-Download QR Access:</strong> Unique URL per table (<code>?table=4</code>) plus a built-in camera QR scanner powered by <code>jsQR</code> and photo-upload fallback.</li>
+          <li><strong>Interactive Menu (21 Dishes, 6 Categories):</strong> Full-text search plus dietary tags (<em>Halal, Spicy, Chef's Special, Vegetarian, Vegan, Gluten-Free</em>).</li>
+          <li><strong>Smart Dish Modifiers:</strong> Choose Half/Full Karahi, cooking style (pure desi ghee vs. oil), leg/chest tikka, paratha wrap style, and extras with real-time Rs. pricing.</li>
+          <li><strong>Bill Splitter &amp; Checkout:</strong> Automatic subtotal, configurable tax (currently 8.25% default), tip selector, per-person split calculator, and Card/Apple Pay/Google Pay/Cash options.</li>
+          <li><strong>Live Order Tracker &amp; Table Calls:</strong> Real-time prep progress bar plus one-tap waiter alerts (Water, Waiter, Bill, Cutlery, Clean Table).</li>
+        </ul>
+      </div>
+      <div class="card dark" style="padding:6.5px 9px;">
+        <h4 style="margin-bottom:3px;">Staff &amp; Admin Operations Console (PIN: 1234)</h4>
+        <ul style="line-height:1.27;margin-bottom:0;">
+          <li><strong>Real-Time Kitchen Display (KDS):</strong> Orders placed on any customer phone appear instantly with an audible chime and elapsed-time alerts (green → amber at 8m → pulsing red at 15m+).</li>
+          <li><strong>Orders Kanban Board:</strong> Smooth workflow across <em>New → Preparing → Ready → Served → Completed</em> with live sales and active-ticket metrics.</li>
+          <li><strong>Instant "86'd" Stock Toggle:</strong> Kitchen marks dishes Sold Out in one click so unavailable items cannot be ordered.</li>
+          <li><strong>Table Calls Queue:</strong> Tracks and resolves pending guest requests per table number.</li>
+          <li><strong>Printable QR Stand Manager:</strong> Generates print-ready tent cards and downloadable PNG QR codes for all 7 dining zones, complete with guest Wi-Fi credentials.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card amber">
+      <h4>What Makes Mirchi 360 Unique (Value Proposition)</h4>
+      <p style="margin-bottom:4px;">
+        <strong>For Budget Students:</strong> Authentic Mirpurkhas spicy Karahi, charcoal BBQ, and Sindhi Biryani flavors packed in fair, transparent PKR pricing—zero middleman markup, built-in bill splitting for hostel roommates, and live preparation visibility.<br />
+        <strong>For Restaurant Management:</strong> Runs entirely in a browser on any phone or tablet without costly proprietary POS hardware, backed by real-time PostgreSQL cloud persistence and instant cross-device kitchen sync.
+      </p>
+      <div class="tech-strip">
+        <span class="tech-pill">React 19</span>
+        <span class="tech-pill">TypeScript</span>
+        <span class="tech-pill">Vite</span>
+        <span class="tech-pill">Tailwind CSS</span>
+        <span class="tech-pill">Node.js + Express</span>
+        <span class="tech-pill">Real-Time SSE Sync</span>
+        <span class="tech-pill">Cloud SQL PostgreSQL</span>
+        <span class="tech-pill">Drizzle ORM</span>
+        <span class="tech-pill">jsQR + QRCode</span>
+        <span class="tech-pill">Firebase Auth Ready</span>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:5px;padding:5.5px 10px;font-size:7.4pt;">
+      <strong>Prototype Note:</strong> Card validation uses client-side Luhn, expiry, and CVV checks in demo mode for safe testing. Before accepting real card payments publicly, a licensed Pakistani merchant gateway (JazzCash, EasyPaisa, Raast, or bank acquiring gateway) and role-based Firebase Auth should replace the demo PIN and simulated payment step.
+    </div>
+  </div>
+
+  <!-- ==================== PAGE 3: MARKET, COMPETITORS & MODEL ==================== -->
+  <div class="page">
+    <div class="section-header first">
+      <div class="sec-num">3</div>
+      <h2>Target Market &amp; Competitor Analysis</h2>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:5px;font-size:7.6pt;">
+      <div class="card amber" style="padding:6px 9px;">
+        <h4 style="margin-bottom:2px;">Primary Target Audience</h4>
+        <p style="margin:0;line-height:1.28;"><strong>Undergraduate &amp; Graduate Students Living Away from Home on a Tight Budget</strong> — hostel residents and shared-flat students in Mirpurkhas aged 18–26 who rely on affordable outside food daily (Rs. 300–500 per meal), value fast service during classes/exams, and frequently split bills with roommates.</p>
+      </div>
+      <div class="card" style="padding:6px 9px;">
+        <h4 style="margin-bottom:2px;">Secondary Customer Segments</h4>
+        <p style="margin:0;line-height:1.28;"><strong>Local Families &amp; Young Professionals</strong> — Mirpurkhas households visiting Mirchi 360 for weekend dinners in the VIP Cabin, Charcoal Courtyard, or Rooftop 360 Table, ordering shareable Karahis (Rs. 1,150–2,150) and Royal BBQ Platters (Rs. 1,850+).</p>
+      </div>
+    </div>
+
+    <h3 class="sub" style="margin:5px 0 3px 0;">Demand Estimation (Mirpurkhas Illustrative Model)</h3>
+    <div class="grid-4" style="margin-bottom:5px;">
+      <div class="kpi dark-top" style="padding:5px 8px;">
+        <div class="k-label">Local Student Pool</div>
+        <div class="k-val" style="font-size:10.8pt;">3,500–5,000</div>
+        <div class="k-sub">Hostel &amp; commuting students</div>
+      </div>
+      <div class="kpi" style="padding:5px 8px;">
+        <div class="k-label">Initial Active Reach</div>
+        <div class="k-val" style="font-size:10.8pt;">~600 Students</div>
+        <div class="k-sub">~15% reachable via campus groups</div>
+      </div>
+      <div class="kpi" style="padding:5px 8px;">
+        <div class="k-label">Monthly Potential</div>
+        <div class="k-val" style="font-size:10.8pt;">1,200 Boxes</div>
+        <div class="k-sub">2 boxes / student / month avg.</div>
+      </div>
+      <div class="kpi green" style="padding:5px 8px;">
+        <div class="k-label">Target Capture</div>
+        <div class="k-val" style="font-size:10.8pt;">600–900 Boxes</div>
+        <div class="k-sub">20–30 boxes/day (profitable)</div>
+      </div>
+    </div>
+
+    <h3 class="sub">Competitor Comparison Matrix</h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:20%;">Competitor Type</th>
+          <th style="width:18%;">Price Range</th>
+          <th style="width:18%;">Ordering Channel</th>
+          <th style="width:20%;">Key Strengths</th>
+          <th style="width:24%;">Gap vs. Mirchi 360</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Local Dhabas &amp; Street Stalls</strong><br /><span style="font-size:7pt;color:#78716c;">Indirect Competitor</span></td>
+          <td>Low<br />Rs. 180 – 300</td>
+          <td>Walk-in / verbal only</td>
+          <td>Lowest cash price; very quick roadside pickup</td>
+          <td>Inconsistent hygiene, no seating, no customization, no tracking or receipts</td>
+        </tr>
+        <tr>
+          <td><strong>Traditional Casual Restaurants</strong><br /><span style="font-size:7pt;color:#78716c;">Direct Competitor</span></td>
+          <td>Medium – High<br />Rs. 800 – 2,200+</td>
+          <td>Paper menu &amp; manual phone calls</td>
+          <td>Family ambiance, larger portions, known local taste</td>
+          <td>Overpriced for solo students; slow manual tickets; no split-bill tool</td>
+        </tr>
+        <tr>
+          <td><strong>Third-Party Delivery Apps</strong><br /><span style="font-size:7pt;color:#78716c;">Indirect / Channel</span></td>
+          <td>High (markups + delivery &amp; fees)</td>
+          <td>Mobile app marketplace</td>
+          <td>Wide customer discovery &amp; fleet network</td>
+          <td>Heavy commissions raise prices; no dine-in QR menu or live KDS</td>
+        </tr>
+        <tr class="highlight-row">
+          <td><strong>Mirchi 360 Mirpurkhas</strong><br /><span class="tag amber">Our Venture</span></td>
+          <td>Budget – Mid<br />Rs. 320–450 boxes/rolls; full menu up to Rs. 2,150</td>
+          <td>Direct QR Web App, Table Stands &amp; WhatsApp</td>
+          <td>Hygienic desi &amp; BBQ taste, zero commission, live KDS, bill splitter, live tracker</td>
+          <td>Requires initial QR habit building &amp; campus hostel trust campaigns</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="section-header" style="margin:6px 0 5px 0;">
+      <div class="sec-num">4</div>
+      <h2>Business Model, Revenue &amp; Canvas</h2>
+    </div>
+
+    <div class="grid-3" style="margin-bottom:5px;font-size:7.1pt;">
+      <div class="card" style="padding:5.5px 8px;">
+        <h4 style="margin-bottom:2px;font-size:7.5pt;">Pricing &amp; Revenue Streams</h4>
+        <ul style="line-height:1.24;margin-bottom:0;">
+          <li><strong>Student Meal Boxes:</strong> Rs. 450/box (core volume product).</li>
+          <li><strong>A La Carte Dine-In:</strong> Rolls (Rs. 320–410), Biryani (Rs. 380–690), Burgers (Rs. 520), BBQ (Rs. 420–1,850), Karahi (Rs. 1,150–2,150).</li>
+          <li><strong>Prepaid Meal Passes:</strong> 5-day / 20-meal student bundles (5–8% discount for upfront cash flow).</li>
+          <li><strong>High-Margin Add-Ons:</strong> Naan, cheese, raita, Mint Margarita (Rs. 240), Matka Chai (Rs. 160).</li>
+        </ul>
+      </div>
+      <div class="card" style="padding:5.5px 8px;">
+        <h4 style="margin-bottom:2px;font-size:7.5pt;">Sales Channels</h4>
+        <ul style="line-height:1.24;margin-bottom:0;">
+          <li><strong>In-Store QR Stands:</strong> Scannable tabletop tent cards across all 7 dining stations.</li>
+          <li><strong>Hostel Direct Web Link:</strong> Shared mobile link requiring no download.</li>
+          <li><strong>Direct Phone / WhatsApp:</strong> +92 336 3300360 for hostel bulk &amp; late-night orders.</li>
+          <li><strong>Campus Pop-Ups:</strong> Event stalls during university sports/society weeks.</li>
+        </ul>
+      </div>
+      <div class="card" style="padding:5.5px 8px;">
+        <h4 style="margin-bottom:2px;font-size:7.5pt;">Customer Acquisition</h4>
+        <ul style="line-height:1.24;margin-bottom:0;">
+          <li><strong>First-Order Hook:</strong> Rs. 50 off first Student Box or free drink on launch week.</li>
+          <li><strong>Roommate Referral:</strong> "Split a Karahi with 2 friends → get 2 free Roghni Naan."</li>
+          <li><strong>Social Proof:</strong> Short Instagram/TikTok reels of live charcoal BBQ &amp; clean packaging.</li>
+          <li><strong>Hostel Ambassadors:</strong> Campus reps earning free meals for group orders.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub" style="margin:5px 0 3px 0;">Business Model Canvas — Mirchi 360 Mirpurkhas</h3>
+    <div class="bmc" style="gap:4px;margin:2px 0 0 0;">
+      <div class="bmc-cell bmc-tall">
+        <h5>Key Partners</h5>
+        <ul>
+          <li>Local halal poultry &amp; mutton suppliers</li>
+          <li>Sabzi Mandi produce &amp; rice wholesalers</li>
+          <li>Kraft packaging &amp; QR sticker printers</li>
+          <li>Part-time local bike riders</li>
+          <li>University hostel reps &amp; student societies</li>
+          <li>Cloud SQL &amp; web hosting provider</li>
+        </ul>
+      </div>
+      <div class="bmc-cell">
+        <h5>Key Activities</h5>
+        <ul>
+          <li>Fresh daily cooking &amp; charcoal BBQ grilling</li>
+          <li>Hygienic sealed box packing</li>
+          <li>Real-time KDS order dispatch</li>
+          <li>QR menu &amp; stock updates</li>
+          <li>Campus promotions &amp; customer care</li>
+        </ul>
+      </div>
+      <div class="bmc-cell bmc-tall bmc-vp">
+        <h5>Value Propositions</h5>
+        <ul>
+          <li><strong>Affordable Student Boxes</strong> (Rs. 450) with authentic spicy desi taste</li>
+          <li><strong>Zero-commission</strong> direct ordering (no aggregator markups)</li>
+          <li><strong>Zero-download QR</strong> menu with customization &amp; spice controls</li>
+          <li><strong>Built-in bill splitter</strong> for hostel groups</li>
+          <li><strong>Live order tracking</strong> &amp; one-tap waiter call alerts</li>
+          <li><strong>Real-time KDS</strong> minimizing kitchen delays &amp; errors</li>
+        </ul>
+      </div>
+      <div class="bmc-cell">
+        <h5>Customer Relationships</h5>
+        <ul>
+          <li>Fast self-service QR flow</li>
+          <li>Transparent prep-time tracking</li>
+          <li>One-tap table service support</li>
+          <li>WhatsApp broadcast meal deals</li>
+          <li>Loyalty stamp / repeat discounts</li>
+        </ul>
+      </div>
+      <div class="bmc-cell bmc-tall">
+        <h5>Customer Segments</h5>
+        <ul>
+          <li><strong>Primary:</strong> Undergrad &amp; grad students living in Mirpurkhas hostels &amp; shared flats on tight budgets</li>
+          <li><strong>Secondary:</strong> Local families dining in (VIP Cabin, Courtyard, Rooftop)</li>
+          <li><strong>Tertiary:</strong> Young working professionals ordering evening rolls &amp; platters</li>
+        </ul>
+      </div>
+      <div class="bmc-cell">
+        <h5>Key Resources</h5>
+        <ul>
+          <li>Mirchi 360 kitchen, tandoor &amp; BBQ grill</li>
+          <li>Signature masala recipes</li>
+          <li>Chef, helper &amp; rider team</li>
+          <li>Custom React / Express / Cloud SQL QR app</li>
+          <li>Printable table QR stands</li>
+        </ul>
+      </div>
+      <div class="bmc-cell">
+        <h5>Channels</h5>
+        <ul>
+          <li>Tabletop QR tent cards</li>
+          <li>Mobile web ordering link</li>
+          <li>Campus WhatsApp &amp; Facebook groups</li>
+          <li>Instagram &amp; TikTok reels</li>
+          <li>Direct phone line (+92 336 3300360)</li>
+        </ul>
+      </div>
+      <div class="bmc-cell bmc-bottom-left">
+        <h5>Cost Structure</h5>
+        <ul>
+          <li><strong>Variable Costs (per box):</strong> Ingredients (Rs. 210), Packaging (Rs. 45), Delivery (Rs. 45) = <strong>Rs. 300</strong></li>
+          <li><strong>Fixed Monthly Costs:</strong> Kitchen allocation, staff stipends, utilities, marketing, Cloud SQL hosting, hygiene = <strong>Rs. 90,000</strong></li>
+        </ul>
+      </div>
+      <div class="bmc-cell bmc-bottom-right">
+        <h5>Revenue Streams</h5>
+        <ul>
+          <li><strong>Student Meal Boxes:</strong> Rs. 450 each (break-even at 600 boxes/mo; profit above 600)</li>
+          <li><strong>Dine-In &amp; Full Menu:</strong> Rolls, Biryani, Burgers, BBQ &amp; Karahi (Rs. 160 – Rs. 2,150)</li>
+          <li><strong>Weekly/Monthly Subscriptions:</strong> Upfront hostel meal passes for predictable cash flow</li>
+          <li><strong>High-Margin Add-Ons:</strong> Drinks, Matka Chai, Kheer, Naan &amp; dips</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE 4: OPERATIONS & STARTUP COSTS ==================== -->
+  <div class="page">
+    <div class="section-header first">
+      <div class="sec-num">5</div>
+      <h2>Operations &amp; Startup Costs</h2>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h4>Required Tools, Equipment &amp; Software</h4>
+        <ul>
+          <li><strong>Digital Platform (Already Built):</strong> Customer QR Menu, In-App Scanner (<code>jsQR</code>), Staff KDS &amp; Kanban Terminal, Table QR Stand Generator, Express API, SSE real-time sync, and Cloud SQL PostgreSQL database (5 tables: <code>users</code>, <code>tables</code>, <code>menu_items</code>, <code>orders</code>, <code>service_requests</code>).</li>
+          <li><strong>POS &amp; Dispatch Gear:</strong> Kitchen tablet/smartphone stand, Wi-Fi router, insulated delivery box/bag, optional thermal receipt printer.</li>
+          <li><strong>Kitchen Equipment:</strong> High-flame burners &amp; karahi woks, charcoal BBQ grill &amp; iron skewers, clay tandoor, refrigerator/freezer, digital food scale, stainless prep tables &amp; food-grade containers.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Key Local Suppliers (Mirpurkhas)</h4>
+        <ul>
+          <li><strong>Poultry &amp; Meat:</strong> Daily morning fresh halal butcher &amp; chicken supplier (chilled delivery before 10:30 AM).</li>
+          <li><strong>Produce &amp; Spices:</strong> Mirpurkhas wholesale Sabzi Mandi (tomatoes, green chilies, onions, mint, limes) plus local basmati rice, flour &amp; spice mill.</li>
+          <li><strong>Packaging Vendor:</strong> Wholesale food-grade kraft meal boxes, foil lining, sealed sauce cups, disposable spoons/tissues, and custom QR logo stickers.</li>
+          <li><strong>Dairy &amp; Beverages:</strong> Local dairy (yogurt, cream, milk for Matka Chai &amp; Kheer) and cold-drink distributor.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub">Team Roles &amp; Responsibilities (2–4 Student Venture Structure)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:24%;">Role</th>
+          <th style="width:38%;">Core Responsibilities</th>
+          <th style="width:38%;">Daily Checkpoints / KPIs</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. Operations &amp; Sourcing Lead</strong><br /><span class="tag amber">CEO / Co-Founder</span></td>
+          <td>Supplier negotiations, fresh halal procurement, portion standardization, hygiene inspections, hostel partnerships.</td>
+          <td>Ingredient cost ≤ Rs. 210/box; zero food-safety complaints; supplier on-time arrival.</td>
+        </tr>
+        <tr>
+          <td><strong>2. Tech &amp; Digital Menu Lead</strong><br /><span class="tag">CTO / Product</span></td>
+          <td>Maintains the Mirchi 360 QR web app, updates menu prices/86'd availability, prints QR table stands, monitors Cloud SQL sync.</td>
+          <td>99%+ uptime; zero broken QR links or missing dish images; instant order sync to KDS.</td>
+        </tr>
+        <tr>
+          <td><strong>3. Kitchen &amp; Fulfillment Lead</strong><br /><span class="tag">COO / Quality</span></td>
+          <td>Monitors Staff KDS timers, manages karahi/BBQ prep queue, tamper-seals meal boxes, checks spice &amp; add-on accuracy.</td>
+          <td>Prep time under 15 minutes for boxes/rolls; &lt;2% order-error rate.</td>
+        </tr>
+        <tr>
+          <td><strong>4. Marketing, Finance &amp; Delivery</strong><br /><span class="tag green">CMO / CFO</span></td>
+          <td>Runs WhatsApp/Instagram campus promotions, batches rider routes to hostels, records daily sales &amp; expense ledger.</td>
+          <td>600+ boxes/mo target; delivery under 35 min; daily cash reconciliation.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="sub">Initial Startup Capital (One-Time Setup Costs — Estimates in PKR)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:58%;">Startup Expense Category</th>
+          <th style="width:22%;">Notes</th>
+          <th style="width:20%;" class="num">Amount (Rs.)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Kitchen equipment, karahi woks, BBQ tools &amp; food-grade containers</td>
+          <td>Core cooking &amp; prep</td>
+          <td class="num">65,000</td>
+        </tr>
+        <tr>
+          <td>Admin/KDS tablet stand, Wi-Fi router &amp; insulated delivery bag</td>
+          <td>Tech &amp; dispatch</td>
+          <td class="num">30,000</td>
+        </tr>
+        <tr>
+          <td>Branding, printed QR table tent cards, flyers &amp; initial 500 boxes</td>
+          <td>Launch packaging</td>
+          <td class="num">25,000</td>
+        </tr>
+        <tr>
+          <td>Food hygiene gear (gloves, aprons, sanitizer), extinguisher &amp; permit</td>
+          <td>Compliance &amp; safety</td>
+          <td class="num">15,000</td>
+        </tr>
+        <tr>
+          <td>Working capital buffer (opening ingredient inventory &amp; contingency)</td>
+          <td>First-month liquidity</td>
+          <td class="num">45,000</td>
+        </tr>
+        <tr>
+          <td>Custom QR Ordering Web App &amp; PostgreSQL Cloud Setup</td>
+          <td>Built in-house by team</td>
+          <td class="num">0 <em>(sweat equity)</em></td>
+        </tr>
+        <tr class="total-row">
+          <td colspan="2">Total Initial Startup Capital Required</td>
+          <td class="num">Rs. 180,000</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="sub">Monthly Fixed Operating Expenses (Estimates in PKR)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:58%;">Monthly Fixed Cost Item</th>
+          <th style="width:22%;">Basis</th>
+          <th style="width:20%;" class="num">Monthly (Rs.)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Shared kitchen / counter allocation (partner kitchen space)</td>
+          <td>Monthly lease share</td>
+          <td class="num">28,000</td>
+        </tr>
+        <tr>
+          <td>Staff fixed base stipend (1 kitchen helper + 1 part-time rider base)</td>
+          <td>Fixed monthly base</td>
+          <td class="num">35,000</td>
+        </tr>
+        <tr>
+          <td>Utilities (commercial gas, electricity, water &amp; broadband Wi-Fi)</td>
+          <td>Monthly average</td>
+          <td class="num">12,000</td>
+        </tr>
+        <tr>
+          <td>Local campus marketing, hostel flyers &amp; promo samples</td>
+          <td>Acquisition budget</td>
+          <td class="num">6,000</td>
+        </tr>
+        <tr>
+          <td>Cloud hosting, Cloud SQL PostgreSQL (scale-to-zero) &amp; domain</td>
+          <td>Developer tier</td>
+          <td class="num">4,500</td>
+        </tr>
+        <tr>
+          <td>Hygiene, cleaning supplies &amp; routine equipment maintenance</td>
+          <td>Monthly upkeep</td>
+          <td class="num">4,500</td>
+        </tr>
+        <tr class="total-row">
+          <td colspan="2">Total Monthly Fixed Operating Expenses</td>
+          <td class="num">Rs. 90,000</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <strong>Lean Student-Pilot Option:</strong> During campus testing (to earn extra marks for real sales), your group can run a <em>zero-rent pre-order pilot</em> by partnering directly with the kitchen on a per-box cost basis—collecting WhatsApp/QR pre-orders for dinner delivery and eliminating the Rs. 28,000 rent &amp; Rs. 65,000 equipment investment upfront.
+    </div>
+  </div>
+
+  <!-- ==================== PAGE 5: KEY CHECK — COST PER BOX & BREAK-EVEN ==================== -->
+  <div class="page">
+    <div class="section-header first">
+      <div class="sec-num">6</div>
+      <h2>Key Check: Cost-Per-Box &amp; Break-Even Analysis</h2>
+    </div>
+
+    <p>
+      To meet the assignment's budget-student requirement, our flagship volume offering is the <strong>Mirchi 360 Student Meal Box</strong> priced at <strong>Rs. 450 per box</strong> — containing a single-person serving of <em>Royal Sindhi Chicken Biryani</em> (or <em>Chicken Mayo Garlic Roll</em>) paired with fresh mint raita/chutney and a side portion, sealed hygienically and delivered to nearby Mirpurkhas hostels.
+    </p>
+
+    <div class="grid-4">
+      <div class="kpi dark-top">
+        <div class="k-label">Selling Price / Box</div>
+        <div class="k-val">Rs. 450</div>
+        <div class="k-sub">Affordable student ticket</div>
+      </div>
+      <div class="kpi">
+        <div class="k-label">Variable Cost / Box</div>
+        <div class="k-val">Rs. 300</div>
+        <div class="k-sub">Ingredients + pack + delivery</div>
+      </div>
+      <div class="kpi green">
+        <div class="k-label">Gross Profit / Box</div>
+        <div class="k-val">Rs. 150</div>
+        <div class="k-sub">33.3% contribution margin</div>
+      </div>
+      <div class="kpi">
+        <div class="k-label">Monthly Fixed Cost</div>
+        <div class="k-val">Rs. 90,000</div>
+        <div class="k-sub">Rent, staff, tech, utils</div>
+      </div>
+    </div>
+
+    <h3 class="sub">Simple Cost-Per-Box Table (Variable Costs in PKR)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:24%;">Cost Component</th>
+          <th style="width:52%;">Exact Breakdown</th>
+          <th style="width:12%;" class="num">Share</th>
+          <th style="width:12%;" class="num">Cost (Rs.)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Ingredients</strong></td>
+          <td>Fresh halal chicken, basmati rice / flaky paratha, cooking oil, Mirpurkhas green chilies, spices, onions, salad, mint raita &amp; chutney</td>
+          <td class="num">70%</td>
+          <td class="num">210</td>
+        </tr>
+        <tr>
+          <td><strong>Packaging</strong></td>
+          <td>Leak-proof food-grade kraft box, foil lining, sealed sauce cup, disposable spoon/tissue pack, branded QR sticker</td>
+          <td class="num">15%</td>
+          <td class="num">45</td>
+        </tr>
+        <tr>
+          <td><strong>Delivery</strong></td>
+          <td>Rider fuel &amp; per-drop delivery allowance amortized across batched hostel drops</td>
+          <td class="num">15%</td>
+          <td class="num">45</td>
+        </tr>
+        <tr class="total-row">
+          <td colspan="2">Total Variable Cost per Box (VC)</td>
+          <td class="num">100%</td>
+          <td class="num">Rs. 300</td>
+        </tr>
+        <tr class="highlight-row">
+          <td colspan="2">Selling Price per Box (P) &nbsp;→&nbsp; Contribution Margin (P − VC)</td>
+          <td class="num">33.3%</td>
+          <td class="num">Rs. 450 &nbsp;(Rs. 150)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="formula-box">
+      <div>
+        <div class="small" style="text-transform:uppercase;letter-spacing:0.08em;color:#a8a29e;font-weight:700;">Step-by-Step Break-Even Calculation</div>
+        <div class="eq">Contribution Margin = Selling Price − Variable Cost</div>
+        <div class="small">Rs. 450 − Rs. 300 = <strong>Rs. 150 per box</strong> (33.3% gross margin)</div>
+        <div class="eq" style="margin-top:8px;">Break-Even Boxes / Month = Fixed Costs ÷ Contribution Margin</div>
+        <div class="small">Rs. 90,000 ÷ Rs. 150 = <strong>600 boxes / month</strong> &nbsp;(<strong>20 boxes / day</strong>)</div>
+        <div class="small" style="margin-top:6px;">
+          <em>Verification Check:</em> Revenue (600 × 450 = Rs. 270,000) − Variable (600 × 300 = Rs. 180,000) − Fixed (Rs. 90,000) = <strong>Rs. 0 Net Profit</strong>
+        </div>
+      </div>
+      <div class="formula-result">
+        <div class="big">600 Boxes</div>
+        <div class="cap">Monthly Break-Even Target</div>
+        <div class="small" style="margin-top:6px;color:#fde68a;"><strong>20 Boxes / Day</strong><br />Rs. 270,000 / mo Revenue</div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <h4>
+        <span>Monthly Break-Even Chart (Boxes Sold vs. PKR Revenue &amp; Cost)</span>
+        <span class="legend">
+          <span><i class="swatch" style="background:#047857;"></i> Revenue (Rs. 450/box)</span>
+          <span><i class="swatch" style="background:#be123c;"></i> Total Cost (90k + 300/box)</span>
+          <span><i class="swatch" style="background:#78716c;border-top:2px dashed #78716c;height:0;"></i> Fixed Cost (Rs. 90k)</span>
+        </span>
+      </h4>
+      <svg viewBox="0 0 640 225" style="width:100%;height:auto;max-height:205px;display:block;" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Break-even chart crossing at 600 boxes and Rs. 270,000">
+        <!-- Grid lines -->
+        <g stroke="#e7e5e4" stroke-width="1">
+          <line x1="68" y1="20" x2="610" y2="20" />
+          <line x1="68" y1="56" x2="610" y2="56" />
+          <line x1="68" y1="92" x2="610" y2="92" />
+          <line x1="68" y1="128" x2="610" y2="128" />
+          <line x1="68" y1="164" x2="610" y2="164" />
+          <line x1="68" y1="190" x2="610" y2="190" stroke="#78716c" />
+          <line x1="68" y1="20" x2="68" y2="190" stroke="#78716c" />
+        </g>
+
+        <!-- Shaded Profit Region (x=600..1000 => px 393.2..610) -->
+        <!-- Scale: x: 0->68, 1000->610 (0.542 px/box); y: 0->190, 450000->20 (170px / 450000) -->
+        <!-- At 600: x=393.2, y=190 - (270000/450000)*170 = 88 -->
+        <!-- At 1000: x=610, rev y=20, cost y=190 - (390000/450000)*170 = 42.7 -->
+        <polygon points="393.2,88 610,20 610,42.7" fill="#047857" fill-opacity="0.14" />
+        <polygon points="68,190 68,156 393.2,88" fill="#be123c" fill-opacity="0.08" />
+
+        <!-- Fixed Cost Line: Rs. 90,000 => y = 190 - (90/450)*170 = 156 -->
+        <line x1="68" y1="156" x2="610" y2="156" stroke="#78716c" stroke-width="1.5" stroke-dasharray="6,4" />
+
+        <!-- Total Cost Line: (0, 90k)->(1000, 390k) -->
+        <line x1="68" y1="156" x2="610" y2="42.7" stroke="#be123c" stroke-width="2.5" />
+
+        <!-- Revenue Line: (0, 0)->(1000, 450k) -->
+        <line x1="68" y1="190" x2="610" y2="20" stroke="#047857" stroke-width="2.5" />
+
+        <!-- Break-even drop lines -->
+        <line x1="393.2" y1="88" x2="393.2" y2="190" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4,3" />
+        <line x1="68" y1="88" x2="393.2" y2="88" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4,3" />
+
+        <!-- Break-even point -->
+        <circle cx="393.2" cy="88" r="6" fill="#d97706" stroke="#ffffff" stroke-width="2" />
+        <rect x="305" y="45" width="160" height="32" rx="6" fill="#181412" />
+        <text x="385" y="59" text-anchor="middle" fill="#fbbf24" font-size="8.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">BREAK-EVEN POINT</text>
+        <text x="385" y="71" text-anchor="middle" fill="#f5f5f4" font-size="8" font-family="Plus Jakarta Sans, sans-serif">600 boxes • Rs. 270,000</text>
+
+        <!-- Zone labels -->
+        <text x="195" y="140" fill="#9f1239" font-size="8.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">LOSS ZONE</text>
+        <text x="530" y="52" fill="#065f46" font-size="8.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">PROFIT</text>
+
+        <!-- Y-axis labels -->
+        <g fill="#57534e" font-size="8" font-family="Plus Jakarta Sans, sans-serif" text-anchor="end">
+          <text x="61" y="23">Rs. 450k</text>
+          <text x="61" y="59">Rs. 355k</text>
+          <text x="61" y="91">Rs. 270k</text>
+          <text x="61" y="131">Rs. 164k</text>
+          <text x="61" y="159">Rs. 90k</text>
+          <text x="61" y="193">Rs. 0</text>
+        </g>
+
+        <!-- X-axis labels -->
+        <g fill="#57534e" font-size="8" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle">
+          <text x="68" y="205">0</text>
+          <text x="176.4" y="205">200</text>
+          <text x="284.8" y="205">400</text>
+          <text x="393.2" y="205" fill="#b45309" font-weight="800">600</text>
+          <text x="501.6" y="205">800</text>
+          <text x="610" y="205">1,000</text>
+          <text x="339" y="220" font-weight="700" fill="#1c1917">Student Meal Boxes Sold per Month</text>
+        </g>
+      </svg>
+    </div>
+
+    <h3 class="sub">Monthly Profit Scenarios (Box Venture Only — Excluding Extra Dine-In Upside)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Scenario</th>
+          <th class="num">Boxes / Day</th>
+          <th class="num">Boxes / Month</th>
+          <th class="num">Revenue (Rs.)</th>
+          <th class="num">Variable Cost (Rs.)</th>
+          <th class="num">Fixed Cost (Rs.)</th>
+          <th class="num">Net Profit (Rs.)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Slow Launch Month</td>
+          <td class="num">15</td>
+          <td class="num">450</td>
+          <td class="num">202,500</td>
+          <td class="num">135,000</td>
+          <td class="num">90,000</td>
+          <td class="num" style="color:#be123c;font-weight:700;">−22,500</td>
+        </tr>
+        <tr class="highlight-row">
+          <td>Break-Even Target</td>
+          <td class="num">20</td>
+          <td class="num">600</td>
+          <td class="num">270,000</td>
+          <td class="num">180,000</td>
+          <td class="num">90,000</td>
+          <td class="num">0</td>
+        </tr>
+        <tr>
+          <td>Growth Target (Month 3–4)</td>
+          <td class="num">30</td>
+          <td class="num">900</td>
+          <td class="num">405,000</td>
+          <td class="num">270,000</td>
+          <td class="num">90,000</td>
+          <td class="num" style="color:#047857;font-weight:700;">+45,000</td>
+        </tr>
+        <tr>
+          <td>Strong Campus Adoption</td>
+          <td class="num">40</td>
+          <td class="num">1,200</td>
+          <td class="num">540,000</td>
+          <td class="num">360,000</td>
+          <td class="num">90,000</td>
+          <td class="num" style="color:#047857;font-weight:700;">+90,000</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="font-size:8pt;color:#44403c;">
+      <strong>Capital Payback Estimate:</strong> At the 900 boxes/month growth scenario (<strong>Rs. 45,000/month</strong> net profit), the initial startup capital of <strong>Rs. 180,000</strong> is fully recovered in <strong>4 months</strong> (180,000 ÷ 45,000 = 4.0). Additional high-margin dine-in Karahi, BBQ platters, and beverage sales shorten payback even further.
+    </p>
+  </div>
+
+  <!-- ==================== PAGE 6: RISKS, ETHICS & CHECKLIST ==================== -->
+  <div class="page">
+    <div class="section-header first">
+      <div class="sec-num">7</div>
+      <h2>Risks, Ethics &amp; Submission Checklist</h2>
+    </div>
+
+    <h3 class="sub">Operational, Financial &amp; Market Risk Matrix</h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:22%;">Risk Area</th>
+          <th style="width:10%;">Severity</th>
+          <th style="width:28%;">Impact on Venture</th>
+          <th style="width:40%;">Practical Mitigation Strategy</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Ingredient Price Inflation</strong></td>
+          <td><span class="tag rose">High</span></td>
+          <td>Weekly jumps in chicken, cooking oil, or mutton squeeze the Rs. 150 box margin.</td>
+          <td>Lock short-term wholesale deals, weigh portions consistently, adjust seasonal sides, and review pricing monthly.</td>
+        </tr>
+        <tr>
+          <td><strong>Peak-Hour Delays</strong></td>
+          <td><span class="tag amber">Medium</span></td>
+          <td>Dinner rush (8–11 PM) slows cooking and irritates hungry hostel students.</td>
+          <td>Use KDS elapsed-time color alerts (8m/15m), batch hostel deliveries by zone, and toggle sold-out items off instantly.</td>
+        </tr>
+        <tr>
+          <td><strong>Internet / Sync Outage</strong></td>
+          <td><span class="tag amber">Medium</span></td>
+          <td>Unstable mobile data or Wi-Fi could briefly interrupt live QR ordering.</td>
+          <td>App includes resilient SSE + polling fallback caching; keep printed menu cards &amp; phone line (+92 336 3300360) active.</td>
+        </tr>
+        <tr>
+          <td><strong>Food Safety &amp; Hygiene</strong></td>
+          <td><span class="tag rose">High</span></td>
+          <td>Even one spoiled meal destroys campus word-of-mouth permanently.</td>
+          <td>Daily fresh halal sourcing, FIFO cold storage, gloved packing, fresh oil rotation, and tamper-evident box stickers.</td>
+        </tr>
+        <tr>
+          <td><strong>Student Price Sensitivity</strong></td>
+          <td><span class="tag amber">Medium</span></td>
+          <td>Students may switch to cheaper roadside stalls for Rs. 20–30 savings.</td>
+          <td>Differentiate via hygiene, reliable delivery, roommate split-bill deals, and weekly meal-pass loyalty discounts.</td>
+        </tr>
+        <tr>
+          <td><strong>Payment &amp; Auth Security</strong></td>
+          <td><span class="tag rose">High</span></td>
+          <td>Current prototype uses simulated card auth &amp; demo staff PIN (<code>1234</code>).</td>
+          <td>Connect a licensed Pakistani gateway (JazzCash/EasyPaisa/Raast/bank), enforce Firebase Auth roles, and configure Sindh sales tax rates before public launch.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="sub">Ethical Standards &amp; Responsible Business Commitments</h3>
+    <div class="grid-2">
+      <div class="card emerald">
+        <h4>Honest Marketing &amp; Pricing Transparency</h4>
+        <p>Every dish displays exact PKR prices, clear portion weights (e.g., 500g half vs. 1 kg full karahi), spice indicators, and accurate dietary labels (<em>Halal, Spicy, Vegetarian</em>). No hidden checkout surcharges or misleading photos.</p>
+      </div>
+      <div class="card emerald">
+        <h4>Fair Labor &amp; Safe Delivery</h4>
+        <p>Riders and kitchen helpers receive fair, on-time base stipends plus per-delivery fuel compensation, reasonable shifts, proper safety gear (helmets), and zero unsafe speed penalties during deliveries.</p>
+      </div>
+      <div class="card">
+        <h4>Halal Integrity &amp; Kitchen Hygiene</h4>
+        <p>100% halal-certified meat sourced daily, clean filtered water for ice and Mint Margaritas, strict separation of raw and cooked food, and zero reuse of cooking oil beyond safe commercial limits.</p>
+      </div>
+      <div class="card">
+        <h4>Customer Privacy &amp; Minimal Data</h4>
+        <p>The Cloud SQL database stores only essential order items, table/delivery identifiers, and timestamps. Student contact info is never sold, shared with advertisers, or used for spam.</p>
+      </div>
+    </div>
+
+    <div class="section-header" style="margin-top:10px;">
+      <div class="sec-num">★</div>
+      <h2>Extra Marks Plan &amp; Assignment Checklist</h2>
+    </div>
+
+    <div class="card amber" style="margin-bottom:7px;">
+      <h4>How to Earn the "Real Hard Money" Extra Marks</h4>
+      <p>The assignment specifically notes: <em>"You will earn extra marks, if you earn real hard money from your business venture."</em> Follow this fast 3-step campus pilot before <strong>30/12/2026</strong>:</p>
+      <ol style="margin:3px 0 0 0;padding-left:18px;font-size:7.6pt;color:#44403c;line-height:1.3;">
+        <li><strong>Pre-Sell 10–20 Student Meal Boxes:</strong> Post your shared Mirchi 360 QR ordering link in 2–3 hostel/class WhatsApp groups offering a 1-day dinner box batch at <strong>Rs. 450</strong>.</li>
+        <li><strong>Fulfill Through the Live App:</strong> Have buyers place orders on the mobile link so tickets chime in your Admin KDS, track profit vs. actual receipts (ingredients + packaging + rider).</li>
+        <li><strong>Attach Proof to LMS:</strong> Include 2–3 screenshots of real KDS orders, anonymized EasyPaisa/JazzCash/cash receipts, and a quick tally of total boxes sold and actual net profit earned.</li>
+      </ol>
+    </div>
+
+    <h3 class="sub">Official PDF Instructions — Final Submission Checklist</h3>
+    <div class="card">
+      <div class="check-item" style="font-size:7.5pt;margin-bottom:3px;"><span class="checkbox"></span><span><strong>Group Size:</strong> Confirm 2 to 4 group members are listed on the Cover Page with names &amp; roll numbers.</span></div>
+      <div class="check-item" style="font-size:7.5pt;margin-bottom:3px;"><span class="checkbox"></span><span><strong>Due Date:</strong> Submit strictly on or before <strong>30/12/2026</strong> (no late submissions accepted).</span></div>
+      <div class="check-item" style="font-size:7.5pt;margin-bottom:3px;"><span class="checkbox"></span><span><strong>LMS Upload Rule:</strong> Upload on <strong>LMS → Virtual Class Week No. 16</strong>. <strong>Each student in the group must upload individually.</strong> No physical copy is required.</span></div>
+      <div class="check-item" style="font-size:7.5pt;margin-bottom:3px;"><span class="checkbox"></span><span><strong>Originality &amp; Plagiarism (&lt;30%):</strong> Rewrite any sections in your team's own words and do not copy from other groups (zero marks for cheating).</span></div>
+      <div class="check-item" style="font-size:7.5pt;margin-bottom:0;"><span class="checkbox"></span><span><strong>All Required Topics Verified:</strong> Problem &amp; Opportunity ✓ | Solution &amp; Value Prop ✓ | Target Market &amp; Competitors ✓ | Business Model &amp; Canvas ✓ | Operations &amp; Startup Costs ✓ | Risks &amp; Ethics ✓ | Budget Student Audience ✓ | Cost-Per-Box &amp; Break-Even Calculation ✓.</span></div>
+    </div>
+
+  </div>
+
+  <!-- ==================== PAGE 7: APPENDIX — FULL LIVE MENU ==================== -->
+  <div class="page">
+    <div class="section-header first" style="margin-bottom:4px;">
+      <div class="sec-num">A</div>
+      <h2>Appendix: Complete Mirchi 360 Mirpurkhas Live Menu</h2>
+    </div>
+    <p style="font-size:7.3pt;margin-bottom:3px;">
+      Below are all <strong>21 menu items</strong> and <strong>7 table QR stations</strong> currently live in the <em>Mirchi 360 Mirpurkhas</em> web application and PostgreSQL database (prices in Pakistani Rupees, <code>Rs.</code>).
+    </p>
+
+    <table class="compact" style="margin:2px 0 6px 0;">
+      <thead>
+        <tr>
+          <th style="width:17%;padding:3px 5px;">Category</th>
+          <th style="width:31%;padding:3px 5px;">Dish Name</th>
+          <th style="width:14%;padding:3px 5px;" class="num">Base Price</th>
+          <th style="width:9%;padding:3px 5px;" class="num">Prep</th>
+          <th style="width:29%;padding:3px 5px;">Key Tags / Custom Options</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Karahi &amp; Handi</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Mirchi 360 Special Chicken Karahi</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 1,150</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">22m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Spicy, Chef Special • Half/Full (1 kg), spice</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Karahi &amp; Handi</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Peshawari Mutton Karahi</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 2,150</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">28m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, GF, Chef Special • Half/Full, desi ghee</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Karahi &amp; Handi</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Chicken Makhni Boneless Handi</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 1,350</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">20m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Chef Special • Half/Full, cheese/naan</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Karahi &amp; Handi</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Creamy Chicken White Karahi</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 1,250</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">22m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, GF • Half/Full (1 kg)</td></tr>
+
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Charcoal BBQ</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Smoky Charcoal Chicken Tikka</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 420</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">16m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Spicy, GF • Leg/Chest, naan/paratha</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Charcoal BBQ</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Chicken Malai Boti</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 680</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">15m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, GF, Chef Special • 8 pcs / 16 pcs</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Charcoal BBQ</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Beef Seekh Kabab (4 Skewers)</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 580</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">14m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Spicy, GF • Ready to fire</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Charcoal BBQ</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Mirchi 360 Royal BBQ Platter</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 1,850</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">25m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Chef Special • Duo / Family (5–6)</td></tr>
+
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Paratha Rolls</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Chicken Mayo Garlic Roll</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 320</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">10m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Chef Special • Puri/Wheat, cheese, mayo</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Paratha Rolls</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Chicken Bihari Boti Roll</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 360</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">11m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Spicy • Student favorite</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Paratha Rolls</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Mirchi 360 Special Cheese Roll</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 410</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">12m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Spicy, Chef Special • Loaded cheese</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Paratha Rolls</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Beef Seekh Kabab Chutney Roll</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 380</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">11m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Spicy • Mint chutney wrap</td></tr>
+
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Biryani &amp; Rice</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Royal Sindhi Chicken Biryani</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 380</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">10m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Spicy, Chef Special • Single/Double, shami</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Biryani &amp; Rice</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Mutton Dum Biryani</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 650</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">12m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, GF • Slow-steamed saffron basmati</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Biryani &amp; Rice</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Chicken Shashlik w/ Egg Fried Rice</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 690</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">16m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal • Sweet-chili glaze + fried rice</td></tr>
+
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Burgers &amp; Naan</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Crispy Zinger Burger &amp; Fries</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 520</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">13m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Chef Special • Double fillet, jalapeño</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Burgers &amp; Naan</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Loaded Masala Cheese Fries</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 350</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">9m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Halal, Spicy • Chicken chunks + cheddar</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Burgers &amp; Naan</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Roghni &amp; Garlic Naan Basket</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 180</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">7m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Veg, Halal • 2x Roghni / Garlic / Mixed</td></tr>
+
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Drinks &amp; Sweets</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Fresh Mint Margarita</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 240</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">5m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Vegan, Veg, GF, Halal • Mirpurkhas lime</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Drinks &amp; Sweets</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Chilled Peshawari Kheer</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 290</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">4m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Veg, GF, Halal, Chef Special • Pistachio &amp; khoya</td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;">Drinks &amp; Sweets</td><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>Special Matka Chai (Doodh Patti)</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">Rs. 160</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">6m</td><td style="padding:2.4px 5px;font-size:6.5pt;">Veg, GF, Halal • Clay-pot cardamom tea</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="sub" style="margin:6px 0 3px 0;">Dining Stations Configured in the Live App (Table QR Stands)</h3>
+    <table class="compact" style="margin:2px 0 7px 0;">
+      <thead>
+        <tr>
+          <th style="width:12%;padding:3px 5px;">Table #</th>
+          <th style="width:32%;padding:3px 5px;">Station Name</th>
+          <th style="width:28%;padding:3px 5px;">Dining Zone / Section</th>
+          <th style="width:14%;padding:3px 5px;" class="num">Capacity</th>
+          <th style="width:14%;padding:3px 5px;">QR Param</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>#1</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;">Family Booth 1</td><td style="padding:2.4px 5px;font-size:6.5pt;">Main Family Hall</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">4 Guests</td><td style="padding:2.4px 5px;font-size:6.5pt;"><code>?table=1</code></td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>#2</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;">Family Booth 2</td><td style="padding:2.4px 5px;font-size:6.5pt;">Main Family Hall</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">4 Guests</td><td style="padding:2.4px 5px;font-size:6.5pt;"><code>?table=2</code></td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>#3</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;">Window Lounge</td><td style="padding:2.4px 5px;font-size:6.5pt;">Main Family Hall</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">2 Guests</td><td style="padding:2.4px 5px;font-size:6.5pt;"><code>?table=3</code></td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>#4</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;">Mirchi VIP Cabin</td><td style="padding:2.4px 5px;font-size:6.5pt;">VIP Family Section</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">8 Guests</td><td style="padding:2.4px 5px;font-size:6.5pt;"><code>?table=4</code></td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>#5</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;">Charcoal Courtyard 1</td><td style="padding:2.4px 5px;font-size:6.5pt;">Open-Air BBQ Lawn</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">6 Guests</td><td style="padding:2.4px 5px;font-size:6.5pt;"><code>?table=5</code></td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>#6</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;">Charcoal Courtyard 2</td><td style="padding:2.4px 5px;font-size:6.5pt;">Open-Air BBQ Lawn</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">4 Guests</td><td style="padding:2.4px 5px;font-size:6.5pt;"><code>?table=6</code></td></tr>
+        <tr><td style="padding:2.4px 5px;font-size:6.5pt;"><strong>#7</strong></td><td style="padding:2.4px 5px;font-size:6.5pt;">Rooftop 360 Table</td><td style="padding:2.4px 5px;font-size:6.5pt;">Rooftop Terrace</td><td style="padding:2.4px 5px;font-size:6.5pt;" class="num">6 Guests</td><td style="padding:2.4px 5px;font-size:6.5pt;"><code>?table=7</code></td></tr>
+      </tbody>
+    </table>
+
+    <div class="grid-2" style="margin-top:6px;">
+      <div class="card" style="padding:7px 9px;">
+        <h4 style="margin-bottom:3px;font-size:7.6pt;">Live System Endpoints &amp; Architecture Summary</h4>
+        <ul style="font-size:6.9pt;line-height:1.28;margin-bottom:0;">
+          <li><code>GET /api/state</code> — Syncs orders, tables, requests &amp; menu</li>
+          <li><code>GET /api/events</code> — Real-time Server-Sent Events (SSE) stream</li>
+          <li><code>POST /api/orders</code> — Saves new order to Cloud SQL &amp; alerts KDS</li>
+          <li><code>PATCH /api/orders/:id/status</code> — Updates ticket workflow status</li>
+          <li><code>POST /api/requests</code> — Sends table call alerts to staff</li>
+          <li><code>PATCH /api/menu/:id/toggle</code> — Toggles Sold-Out / 86'd stock live</li>
+        </ul>
+      </div>
+      <div class="card amber" style="padding:7px 9px;">
+        <h4 style="margin-bottom:3px;font-size:7.6pt;">Quick Demo Access &amp; Links</h4>
+        <p style="font-size:7pt;margin-bottom:2.5px;line-height:1.28;">
+          <strong>Shared Public App URL:</strong><br />
+          <code style="font-size:6.3pt;word-break:break-all;">https://ais-pre-bnlo5enxaapketvzwpctjr-803487227090.asia-east1.run.app</code>
+        </p>
+        <p style="font-size:7pt;margin-bottom:2.5px;line-height:1.28;">
+          <strong>Table 4 Direct Link:</strong> <code>/?table=4</code><br />
+          <strong>Staff KDS / Admin Terminal PIN:</strong> <code>1234</code><br />
+          <strong>Contact:</strong> +92 336 3300360 • Mirpurkhas, Sindh, Pakistan
+        </p>
+        <p style="font-size:6.6pt;color:#78716c;margin:3px 0 0 0;">
+          <em>Prepared for LMS Submission — Entrepreneurship Assignment (Due 30/12/2026)</em>
+        </p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:7px;text-align:center;background:#181412;color:#f5f5f4;border-color:#292524;padding:9px 16px;">
+      <h3 class="serif" style="color:#fbbf24;font-size:11.5pt;margin-bottom:2px;">Thank You — Mirchi 360 Mirpurkhas</h3>
+      <p style="font-size:7.2pt;color:#d6d3d1;margin:0;">
+        Authentic Desi, Charcoal BBQ &amp; Fast Food • Powered by Zero-Commission QR Dining &amp; Cloud SQL Technology
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>

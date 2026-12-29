@@ -1,0 +1,6 @@
+{
+  "name": "BistroScan - QR Menu & Live Restaurant Orders",
+  "description": "Seamless QR-connected digital dining menu, instant ordering, secure payment gateway checkout, customer live tracking, and real-time staff KDS dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
